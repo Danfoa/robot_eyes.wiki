@@ -25,8 +25,9 @@ This Node uses a point cloud message and RANSAC algorithm to find planar compone
     * Message Buffer size: `1`.
 
 ## Launching
-The node has only one console line argument; "`input`" which is the name of the input topic, this name is used as output topic name as "_`input`/cluster_colored_"
+The node receive as parameters the subscriber ("`input`") and publisher ("`output`") topics names.
 ```
-  <node pkg="robot_eyes" type="cloud_colorer" name="cloud_colorer"
-            args="input:=/robot_eyes/plane_segmented_cloud"/>
+  <node pkg="robot_eyes" type="plane_segmenter" name="plane_segmenter" 
+        args="input:=/realsense/camera/depth_registered/points
+              output:=/robot_eyes/plane_segmented_cloud"/>
 ```
