@@ -31,3 +31,5 @@ The node receive as parameters the subscriber ("`input`") and publisher ("`outpu
         args="input:=/realsense/camera/depth_registered/points
               output:=/robot_eyes/plane_segmented_cloud"/>
 ```
+
+![plannar_segmentation](https://user-images.githubusercontent.com/8356912/40269511-3821775e-5b45-11e8-9431-cc66e41db78b.png)

@@ -1,6 +1,6 @@
 # Robot Eyes
 
-(Work in progress...see [Wiki](https://github.com/Danfoa/robot_eyes/wiki/) for further documentation)
+(Work in progress)
 
 This package intents to create a modular system for RGB-D and/or RGB image processing, integrating state of the art research and vision frameworks like PCL.
 
@@ -22,7 +22,9 @@ Initially we want to achieve a modular design for:
 
 
 ## Nodes
-* Segmentation:
-    * [Plane Segmenter](https://github.com/Danfoa/robot_eyes/wiki/plane_segmenter): This Node uses RANSAC algorithm to find planar component in the cloud.
-* Visualization:
-    * [Cloud Colorer](https://github.com/Danfoa/robot_eyes/wiki/cloud_colorer): This Node color clusters of a cloud for visualization purposes.
+
+* Segmentation
+    * [plane_segmenter](https://github.com/Danfoa/robot_eyes/wiki/plane_segmenter)
+    * [cylinder_segmenter](https://github.com/Danfoa/robot_eyes/wiki/plane_segmenter)
+* Common
+    * [cloud_colorer](https://github.com/Danfoa/robot_eyes/wiki/cloud_colorer)
