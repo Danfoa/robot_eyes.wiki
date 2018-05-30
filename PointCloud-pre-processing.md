@@ -27,9 +27,9 @@ The _rs200_simulation.launch_ file will open Rviz with the adecuate GUI configua
 In order to see dynamicly the output from the filter Nodelets, on the PointCloud2 pannel of Rviz change thhe active topic to `voxelgrid/output` or `<input_cloud_topic>/filtered`, the first one will show the output of the voxelgrid Nodelet and the second the output of both the Voxelgrid and Stadistical Outliner Removal Nodelets.
 
 
-<img src="https://user-images.githubusercontent.com/8356912/40696677-6974ddb0-638c-11e8-9c3c-31b735728e1a.png" height="300"/>
+<img src="https://user-images.githubusercontent.com/8356912/40696677-6974ddb0-638c-11e8-9c3c-31b735728e1a.png" height="280"/>
 
-<img src="https://user-images.githubusercontent.com/8356912/40696679-69acafa6-638c-11e8-9118-d88feac7edca.png" height="300"/>
+<img src="https://user-images.githubusercontent.com/8356912/40696679-69acafa6-638c-11e8-9118-d88feac7edca.png" height="280"/>
 
 _Voxelgrid downsampling output     ------------     Stadistical Outliner Removal output_
 ## Tunning the filtering parameters
