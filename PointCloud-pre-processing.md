@@ -26,13 +26,16 @@ The _rs200_simulation.launch_ file will open Rviz with the adecuate GUI configua
 
 In order to see dynamicly the output from the filter Nodelets, on the PointCloud2 pannel of Rviz change thhe active topic to `voxelgrid/output` or `<input_cloud_topic>/filtered`, the first one will show the output of the voxelgrid Nodelet and the second the output of both the Voxelgrid and Stadistical Outliner Removal Nodelets.
 
-TO-DO: Place images here
+
+![downsampled](https://user-images.githubusercontent.com/8356912/40696677-6974ddb0-638c-11e8-9c3c-31b735728e1a.png)
+
+![filtered](https://user-images.githubusercontent.com/8356912/40696679-69acafa6-638c-11e8-9118-d88feac7edca.png)
 
 ## Tunning the filtering parameters
 
 If you set the `tunning` launch parameter to `true` the rqt_reconfigure GUI will pop-up. By choosing one of the two Nodelets listed on the left container, you will be able to visualize which Node's parameters can be modified dinamicly, and see the effect in real time on the output from the filters in Rviz.
 
-TO-DO: Place image here 
+![rqt](https://user-images.githubusercontent.com/8356912/40696678-69918348-638c-11e8-9d07-91f37d3d17e7.png)
 
 ## Understanding the example
 
