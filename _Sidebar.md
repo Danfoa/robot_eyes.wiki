@@ -4,7 +4,7 @@
 * [Starting Steps](https://github.com/Danfoa/robot_eyes/wiki/Starting-Steps)
 * Examples
     * [Integrate RS200 with your robot](https://github.com/Danfoa/invite-robotics/wiki/Tutorial---3D-Sensor-Integration)
-    * [Point Cloud pre processing](https://github.com/Danfoa/invite-robotics/wiki/PointCloud-pre-processing)
+    * [Point Cloud pre processing](https://github.com/Danfoa/robot_eyes/wiki/PointCloud-pre-processing)
 * Nodelets
     * Common
         * [CloudColorer]((https://github.com/Danfoa/robot_eyes/wiki/nodelets/CloudColorer))
